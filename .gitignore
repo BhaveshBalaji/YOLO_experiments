@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# Ultralytics & outputs
+runs/
+*.onnx
+*.pt
+*.engine
+
+# Videos & large media (keep out of repo)
+videos/
+outputs/
+*.mp4
+*.mov
+
+# VS Code
+.vscode/
